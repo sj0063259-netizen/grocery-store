@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .intro-container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background:#0f3d2e;
+        }
+        .header{
+    text-align:center;
+    padding:20px;
+    background:#0f3d2e;
+    color:white;
+}
+        .intro img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+        h1{
+            color: white;
+            scroll-padding-right: 10px;
+        }
+        table{
+    border-collapse: collapse;
+    width: 90%;
+    margin: auto;
+    background:white;
+    color:black;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+        th{
+            background-color: bisque;
+        }
+        button{
+    background: linear-gradient(45deg, #4CAF50, #2E7D32);
+    color: white;
+    border-radius: 6px;
+    border: none;
+    padding: 6px 12px;
+    margin: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+section{
+    padding: 20px;
+}
+footer{
+    text-align:center;
+    padding:15px;
+    background-color: #0f3d2e;
+    color:white;
+    margin-top:30px;
+}
+.info{
+    background:#e8f5e9;
+    padding:20px;
+    text-align:center;
+    color:#0f3d2e;
+}.instruction{
+    text-align:center;
+    padding:20px;
+}
+.float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    font-size:24px;
+    padding:12px 16px;
+    border-radius:50%;
+    text-decoration:none;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+.contact{
+    background:#f1f1f1;
+    padding:20px;
+    text-align:center;
+}
+    </style>
+</head>
+<body>
+    <section id="front page">
+        <div class="intro-container">
+            <section class="intro">
+                <header class="header">
+                <h1>Grocerry Connection</h1>
+                <P><b>Paradise for food lover.</b></P> 
+                </header>  
+             </section>
+ <section class="intro">
+    <img src="https://dcassetcdn.com/design_img/2997645/651658/651658_16602222_2997645_219b249e_image.jpg" alt="logo">
+ </section>
+        </div>
+    </section>
+    <section class="info">
+    <h2>How to Order</h2>
+    <p>
+        1️⃣ Select your product and click Pay button  
+        <br>
+        2️⃣ Complete the payment using UPI / QR  
+        <br>
+        3️⃣ Send payment screenshot on WhatsApp  
+        <br>
+        4️⃣ Your order will be confirmed quickly
+    </p>
+</section>
+     <section style="background:#f9f9f9;">
+        <h2>Items avilable for sell</h2>
+        <table style="background-color: beige;">
+            <tr>
+                <th>sl.No</th>
+                <th>Items</th>
+                <th>Image</th>
+                <th>price(in rupees)</th>
+                <th>sell</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Kukrkure</td>
+                <td><img src="https://images.squarespace-cdn.com/content/v1/66e806e6c1862d4e0dcade8e/ab93b3e8-580e-4aeb-9fd8-238c70118250/Elephant+Design_Pepsico+India_Kurkure_Packaging+Design_Food+%26+Beverage_Munchies+Snacks_1.png"height="60px"width="60px" alt="image"></td>
+                <td>10</td>
+                <td>
+                        <a href="upi://pay?pa=8987144290@naviaxis&pn=Satyam%20Kumar%20Jha&am=10&cu=INR">
+<button>Pay ₹10</button>
+</a></li>
+                        <a href="qr10.jpeg" target="_blank">
+    <button>Sell</button>
+</a>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Lays</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4_ghgypLMBGmkZGkyeoeobfXt-sXLWpURQ&s"height="60px"width="60px" alt="image"></td>
+                <td>20</td>
+                <td>
+                        <a href="upi://pay?pa=8987144290@naviaxis&pn=Satyam%20Kumar%20Jha&am=20&cu=INR">
+<button>Pay ₹20</button>
+</a></li>
+                        <a href="qr20.jpeg" target="_blank">
+    <button>Sell</button>
+</a></li>
+                    </td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>Dairy Milk</td>
+                <td><img src="https://kiranamarket.com/wp-content/uploads/2020/12/Cadbury_Dairy_Milk_Silk_Bubbly_Chocolate_Bar_50_g.jpg"height="60px"width="60px" alt="image"></td>
+                <td>45</td>
+                <td>
+                        <a href="upi://pay?pa=8987144290@naviaxis&pn=Satyam%20Kumar%20Jha&am=45&cu=INR">
+<button>Pay ₹45</button>
+</a>
+                        <a href="qr45.jpeg" target="_blank">
+    <button>Sell</button>
+</a>
+                </td>     
+                </tr>
+             <tr>
+                <td>4</td>
+                <td>Fivestar</td>
+                <td><img src="https://m.media-amazon.com/images/I/41i6i4oj8-L.jpg"height="60px"width="60px" alt="image"></td>
+                <td>30</td>
+                <td>
+                        <a href="upi://pay?pa=8987144290@naviaxis&pn=Satyam%20Kumar%20Jha&am=30&cu=INR">
+<button>Pay ₹30</button>
+</a>
+                        <a href="qr30.jpeg" target="_blank">
+    <button>Sell</button>
+</a>
+                    </td>
+            </tr>
+             <tr>
+                <td>5</td>
+                <td>KitKat</td>
+                <td><img src="https://m.media-amazon.com/images/I/71NTIS4-BRL._AC_UF894,1000_QL80_.jpg"height="60px"width="60px" alt="image"></td>
+                <td>45</td>
+                <td>
+                        <a href="upi://pay?pa=8987144290@naviaxis&pn=Satyam%20Kumar%20Jha&am=45&cu=INR">
+<button>Pay ₹45</button>
+</a>
+                        <a href="qr45.jpeg" target="_blank">
+    <button>Sell</button>
+</a>
+                </td>
+            </tr>
+        </table>
+    </section>
+    <section class="instruction">
+    <h2>Payment Confirmation</h2>
+    <p>
+        After payment, please send screenshot on WhatsApp for order confirmation.
+    </p>
+</section>
+<a href="https://wa.me/918987144290"class="float"target="_blank">
+    Chat on WhatsApp
+</a>
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: 8987144290</p>
+    <p>📍 Location: Your City</p>
+    <p>🕒 Delivery Time: 10 AM – 9 PM</p>
+</section>
+     <footer>
+        <p>&copy; 2026 Grocery Store 
+                   Created by Satyam Kumar Jha  
+                 All Rights Reserved</p>
+    </footer>
+</body>
+</html>
